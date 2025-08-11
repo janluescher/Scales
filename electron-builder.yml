@@ -1,0 +1,16 @@
+appId: com.yourdomain.music-scales
+productName: Music Scales App
+files:
+  - "dist/**"
+  - "electron/**"
+extraMetadata:
+  main: "electron/main.js"
+directories:
+  output: "release"
+win:
+  target: nsis
+  artifactName: "${productName}-Setup-${version}.exe"
+nsis:
+  oneClick: true
+  perMachine: false
+  allowToChangeInstallationDirectory: false
